@@ -26,6 +26,14 @@ A Christmas take on Flappy Bird, made in Godot with GDScript. Keep Santa in the 
 3. In Godot, click **Import** and select `project.godot`.
 4. Press **F5**.
 
+## Why I made it
+
+It's Christmas, so I thought a Santa theme was the best one to choose. This is my first game made with Godot, and I wanted to learn how scenes, signals and collisions work by building something simple that people can play.
+
+## AI usage
+
+I used AI to help debug errors, such as collisions, pipe spacing and restarting, and to learn how to fix it.
+
 ## Credits
 
 - Built using [Coding with Russ's Flappy Bird tutorial](https://www.youtube.com/watch?v=9f9t9eiCDAA) as a guide.
