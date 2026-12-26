@@ -2,7 +2,7 @@
 
 A Christmas take on Flappy Bird, made in Godot with GDScript. Keep Santa in the air and fly him through the candy cane pipes.
 
-**▶ Play it here:** https://YOUR-USERNAME.itch.io/flappy-santa
+**▶ Play it here:** (https://strangexer.itch.io/flappy-santa)
 
 ## How to play
 
